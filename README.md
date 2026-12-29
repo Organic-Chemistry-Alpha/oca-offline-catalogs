@@ -48,6 +48,8 @@ Pobierz katalog na urządzenie, odłącz internet i otwórz zapisane artykuły, 
 **[Wszystkie pliki wydania](https://github.com/Organic-Chemistry-Alpha/oca-offline-catalogs/releases/tag/v2026.12.15)** · [Instrukcja instalacji PDF](Katalogi-offline-instrukcja-1.1.pdf) · [Sumy SHA-256 pakietów](SHA256SUMS.txt) · [Wycena wykonania przez firmę](WYCENA.md)
 
 > **[OCA Science Studio](https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=pl)** · Obróć cząsteczkę w 3D i porównaj ją z mapą potencjału elektrostatycznego. [Wesprzyj rozwój Studio na Patronite](https://patronite.pl/oca-science-studio). Wpłaty finansują bezpłatne narzędzia edukacyjne i weryfikację modeli.
+>
+> Porównaj [wodę](https://organicchemistryalpha.com/oca-science-films/?l=pl#01) i [CO₂](https://organicchemistryalpha.com/oca-science-films/?l=pl#02) w 32 sekundy. [Obróć modele w „Otwartej próbie”](https://organicchemistryalpha.com/oca-otwarta-proba/) · [Wszystkie 30 filmów](https://organicchemistryalpha.com/oca-science-films/?l=pl) · [Repozytorium Studio](https://github.com/Organic-Chemistry-Alpha/oca-science-studio)
 
 ## Wybierz urządzenie
 
@@ -80,5 +82,7 @@ Autorzy wydania źródłowego opisują test instalacji na Linuksie i emulatorze 
 ## English quick start
 
 > **[OCA Science Studio](https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=en)** · Rotate a molecule in 3D and compare it with its electrostatic potential map. [Support the project on Patronite](https://patronite.pl/oca-science-studio). Contributions fund free chemistry education tools and model validation.
+>
+> Compare [water](https://organicchemistryalpha.com/oca-science-films/?l=en#01) and [CO₂](https://organicchemistryalpha.com/oca-science-films/?l=en#02) in 32 seconds. [Rotate the models in Otwarta próba (in Polish)](https://organicchemistryalpha.com/oca-otwarta-proba/) · [All 30 films](https://organicchemistryalpha.com/oca-science-films/?l=en) · [Studio repository](https://github.com/Organic-Chemistry-Alpha/oca-science-studio)
 
 Choose one format from the table. On desktop, install the matching package and launch the catalog from the applications menu. Android includes the full snapshot inside the APK. On iPhone or iPad, add the web reader to your Home Screen, open it and finish the first download while online. To keep videos, PDFs and MEP surfaces offline, download the ZIM archive and open it in Kiwix. Checkout and account access use the online store. [Installation guide in Polish](Katalogi-offline-instrukcja-1.1.pdf) · [Release files](https://github.com/Organic-Chemistry-Alpha/oca-offline-catalogs/releases/tag/v2026.12.15)
